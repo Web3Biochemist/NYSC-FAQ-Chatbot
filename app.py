@@ -43,6 +43,9 @@ st.markdown(
         background-color: #f5f7f9;
         border: 1px solid #e1e5e9;
         margin-top: 1rem;
+        color: #222222 !important;
+        font-size: 1.05rem;
+        line-height: 1.6;
     }
 
     .category {
