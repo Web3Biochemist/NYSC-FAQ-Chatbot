@@ -1,0 +1,531 @@
+﻿faq_id,utterance,utterance_type
+FAQ001,What is NYSC?,canonical
+FAQ001,Can you explain NYSC?,paraphrase_1
+FAQ001,Tell me about NYSC.,paraphrase_2
+FAQ001,I need information about NYSC.,paraphrase_3
+FAQ001,NYSC meaning and details,paraphrase_4
+FAQ002,Why was NYSC established?,canonical
+FAQ002,Can you explain why NYSC established?,paraphrase_1
+FAQ002,What is the reason NYSC established?,paraphrase_2
+FAQ002,I want to understand why NYSC established.,paraphrase_3
+FAQ002,Why exactly NYSC established?,paraphrase_4
+FAQ003,How long is the NYSC service year?,canonical
+FAQ003,How much time does the NYSC service year take?,paraphrase_1
+FAQ003,What is the duration of the NYSC service year?,paraphrase_2
+FAQ003,How many days or months is the NYSC service year?,paraphrase_3
+FAQ003,I want to know how long the NYSC service year lasts.,paraphrase_4
+FAQ004,What are the four main parts of the NYSC service year?,canonical
+FAQ004,Can you explain the four main parts of the NYSC service year?,paraphrase_1
+FAQ004,Tell me about the four main parts of the NYSC service year.,paraphrase_2
+FAQ004,I need information about the four main parts of the NYSC service year.,paraphrase_3
+FAQ004,the four main parts of the NYSC service year meaning and details,paraphrase_4
+FAQ005,Who is a Prospective Corps Member (PCM)?,canonical
+FAQ005,Which people a Prospective Corps Member (PCM)?,paraphrase_1
+FAQ005,Who exactly a Prospective Corps Member (PCM)?,paraphrase_2
+FAQ005,Tell me who a Prospective Corps Member (PCM).,paraphrase_3
+FAQ005,I need to know who a Prospective Corps Member (PCM).,paraphrase_4
+FAQ006,Where can I get official NYSC information?,canonical
+FAQ006,Where should I go to get official NYSC information?,paraphrase_1
+FAQ006,How can I find where to get official NYSC information?,paraphrase_2
+FAQ006,I need the official place to get official NYSC information.,paraphrase_3
+FAQ006,Where exactly can I get official NYSC information?,paraphrase_4
+FAQ007,Does NYSC have offices in every state?,canonical
+FAQ007,Please confirm: Does NYSC have offices in every state?,paraphrase_1
+FAQ007,I want to know whether have offices in every state.,paraphrase_2
+FAQ007,Is it possible that have offices in every state?,paraphrase_3
+FAQ007,Information about whether have offices in every state,paraphrase_4
+FAQ008,What does PPA mean in NYSC?,canonical
+FAQ008,Can you explain PPA mean in NYSC?,paraphrase_1
+FAQ008,Tell me about PPA mean in NYSC.,paraphrase_2
+FAQ008,I need information about PPA mean in NYSC.,paraphrase_3
+FAQ008,PPA mean in NYSC meaning and details,paraphrase_4
+FAQ009,What does CDS mean in NYSC?,canonical
+FAQ009,Can you explain CDS mean in NYSC?,paraphrase_1
+FAQ009,Tell me about CDS mean in NYSC.,paraphrase_2
+FAQ009,I need information about CDS mean in NYSC.,paraphrase_3
+FAQ009,CDS mean in NYSC meaning and details,paraphrase_4
+FAQ010,What is SAED in NYSC?,canonical
+FAQ010,Can you explain SAED in NYSC?,paraphrase_1
+FAQ010,Tell me about SAED in NYSC.,paraphrase_2
+FAQ010,I need information about SAED in NYSC.,paraphrase_3
+FAQ010,SAED in NYSC meaning and details,paraphrase_4
+FAQ011,How do I navigate to the different NYSC portals and online services?,canonical
+FAQ011,What is the process to navigate to the different NYSC portals and online services?,paraphrase_1
+FAQ011,Please explain how to navigate to the different NYSC portals and online services.,paraphrase_2
+FAQ011,I need help with how to navigate to the different NYSC portals and online services.,paraphrase_3
+FAQ011,Steps for navigate to the different NYSC portals and online services,paraphrase_4
+FAQ012,Who can register for NYSC online?,canonical
+FAQ012,Which people register for NYSC online?,paraphrase_1
+FAQ012,Who exactly register for NYSC online?,paraphrase_2
+FAQ012,Tell me who register for NYSC online.,paraphrase_3
+FAQ012,I need to know who register for NYSC online.,paraphrase_4
+FAQ013,What do I need before starting NYSC online registration?,canonical
+FAQ013,Can you explain What do I need before starting NYSC online registration?,paraphrase_1
+FAQ013,Tell me more about What do I need before starting NYSC online registration.,paraphrase_2
+FAQ013,I need information about What do I need before starting NYSC online registration.,paraphrase_3
+FAQ013,Help me understand What do I need before starting NYSC online registration.,paraphrase_4
+FAQ014,How do I register for NYSC online?,canonical
+FAQ014,What is the process to register for NYSC online?,paraphrase_1
+FAQ014,Please explain how to register for NYSC online.,paraphrase_2
+FAQ014,I need help with how to register for NYSC online.,paraphrase_3
+FAQ014,Steps for register for NYSC online,paraphrase_4
+FAQ015,Can someone register for NYSC on my behalf?,canonical
+FAQ015,Please confirm: Can someone register for NYSC on my behalf?,paraphrase_1
+FAQ015,I want to know whether Can someone register for NYSC on my behalf.,paraphrase_2
+FAQ015,Is it possible that Can someone register for NYSC on my behalf?,paraphrase_3
+FAQ015,Information about whether Can someone register for NYSC on my behalf,paraphrase_4
+FAQ016,Why is my name not on the NYSC Senate list?,canonical
+FAQ016,Can you explain why my name not on the NYSC Senate list?,paraphrase_1
+FAQ016,What is the reason my name not on the NYSC Senate list?,paraphrase_2
+FAQ016,I want to understand why my name not on the NYSC Senate list.,paraphrase_3
+FAQ016,Why exactly my name not on the NYSC Senate list?,paraphrase_4
+FAQ017,What should I do if my matriculation or JAMB number already exists on the NYSC portal?,canonical
+FAQ017,Can you explain What should I do if my matriculation or JAMB number already exists on the NYSC portal?,paraphrase_1
+FAQ017,Tell me more about What should I do if my matriculation or JAMB number already exists on the NYSC portal.,paraphrase_2
+FAQ017,I need information about What should I do if my matriculation or JAMB number already exists on the NYSC portal.,paraphrase_3
+FAQ017,Help me understand What should I do if my matriculation or JAMB number already exists on the NYSC portal.,paraphrase_4
+FAQ018,Do I need a functional email address for NYSC registration?,canonical
+FAQ018,Please confirm: Do I need a functional email address for NYSC registration?,paraphrase_1
+FAQ018,I want to know whether need a functional email address for NYSC registration.,paraphrase_2
+FAQ018,Is it possible that need a functional email address for NYSC registration?,paraphrase_3
+FAQ018,Information about whether need a functional email address for NYSC registration,paraphrase_4
+FAQ019,Can I use any phone number for NYSC registration?,canonical
+FAQ019,Please confirm: Can I use any phone number for NYSC registration?,paraphrase_1
+FAQ019,I want to know whether use any phone number for NYSC registration.,paraphrase_2
+FAQ019,Is it possible that use any phone number for NYSC registration?,paraphrase_3
+FAQ019,Information about whether use any phone number for NYSC registration,paraphrase_4
+FAQ020,What type of passport photograph should I upload for NYSC registration?,canonical
+FAQ020,Can you explain What type of passport photograph should I upload for NYSC registration?,paraphrase_1
+FAQ020,Tell me more about What type of passport photograph should I upload for NYSC registration.,paraphrase_2
+FAQ020,I need information about What type of passport photograph should I upload for NYSC registration.,paraphrase_3
+FAQ020,Help me understand What type of passport photograph should I upload for NYSC registration.,paraphrase_4
+FAQ021,What happens if I submit fake documents to NYSC?,canonical
+FAQ021,Can you explain What happens if I submit fake documents to NYSC?,paraphrase_1
+FAQ021,Tell me more about What happens if I submit fake documents to NYSC.,paraphrase_2
+FAQ021,I need information about What happens if I submit fake documents to NYSC.,paraphrase_3
+FAQ021,Help me understand What happens if I submit fake documents to NYSC.,paraphrase_4
+FAQ022,What is NYSC biometric registration?,canonical
+FAQ022,Can you explain NYSC biometric registration?,paraphrase_1
+FAQ022,Tell me about NYSC biometric registration.,paraphrase_2
+FAQ022,I need information about NYSC biometric registration.,paraphrase_3
+FAQ022,NYSC biometric registration meaning and details,paraphrase_4
+FAQ023,What happens if my biometrics cannot be verified at camp?,canonical
+FAQ023,Can you explain What happens if my biometrics cannot be verified at camp?,paraphrase_1
+FAQ023,Tell me more about What happens if my biometrics cannot be verified at camp.,paraphrase_2
+FAQ023,I need information about What happens if my biometrics cannot be verified at camp.,paraphrase_3
+FAQ023,Help me understand What happens if my biometrics cannot be verified at camp.,paraphrase_4
+FAQ024,What is the NYSC mobilization timetable?,canonical
+FAQ024,Can you explain the NYSC mobilization timetable?,paraphrase_1
+FAQ024,Tell me about the NYSC mobilization timetable.,paraphrase_2
+FAQ024,I need information about the NYSC mobilization timetable.,paraphrase_3
+FAQ024,the NYSC mobilization timetable meaning and details,paraphrase_4
+FAQ025,Can a part-time graduate register on the NYSC portal?,canonical
+FAQ025,Please confirm: Can a part-time graduate register on the NYSC portal?,paraphrase_1
+FAQ025,I want to know whether part-time graduate register on the NYSC portal.,paraphrase_2
+FAQ025,Is it possible that part-time graduate register on the NYSC portal?,paraphrase_3
+FAQ025,Information about whether part-time graduate register on the NYSC portal,paraphrase_4
+FAQ026,What can I do on my NYSC dashboard after registration?,canonical
+FAQ026,Can you explain What can I do on my NYSC dashboard after registration?,paraphrase_1
+FAQ026,Tell me more about What can I do on my NYSC dashboard after registration.,paraphrase_2
+FAQ026,I need information about What can I do on my NYSC dashboard after registration.,paraphrase_3
+FAQ026,Help me understand What can I do on my NYSC dashboard after registration.,paraphrase_4
+FAQ027,Can I correct a spelling mistake in my name after NYSC registration?,canonical
+FAQ027,Please confirm: Can I correct a spelling mistake in my name after NYSC registration?,paraphrase_1
+FAQ027,I want to know whether correct a spelling mistake in my name after NYSC registration.,paraphrase_2
+FAQ027,Is it possible that correct a spelling mistake in my name after NYSC registration?,paraphrase_3
+FAQ027,Information about whether correct a spelling mistake in my name after NYSC registration,paraphrase_4
+FAQ028,Can I correct my date of birth on the NYSC portal?,canonical
+FAQ028,Please confirm: Can I correct my date of birth on the NYSC portal?,paraphrase_1
+FAQ028,I want to know whether correct my date of birth on the NYSC portal.,paraphrase_2
+FAQ028,Is it possible that correct my date of birth on the NYSC portal?,paraphrase_3
+FAQ028,Information about whether correct my date of birth on the NYSC portal,paraphrase_4
+FAQ029,Can I correct my course of study after registration?,canonical
+FAQ029,Please confirm: Can I correct my course of study after registration?,paraphrase_1
+FAQ029,I want to know whether correct my course of study after registration.,paraphrase_2
+FAQ029,Is it possible that correct my course of study after registration?,paraphrase_3
+FAQ029,Information about whether correct my course of study after registration,paraphrase_4
+FAQ030,What is fresh registration on the NYSC portal?,canonical
+FAQ030,Can you explain fresh registration on the NYSC portal?,paraphrase_1
+FAQ030,Tell me about fresh registration on the NYSC portal.,paraphrase_2
+FAQ030,I need information about fresh registration on the NYSC portal.,paraphrase_3
+FAQ030,fresh registration on the NYSC portal meaning and details,paraphrase_4
+FAQ031,What is the difference between revalidation and remobilization?,canonical
+FAQ031,Can you explain the difference between revalidation and remobilization?,paraphrase_1
+FAQ031,Tell me about the difference between revalidation and remobilization.,paraphrase_2
+FAQ031,I need information about the difference between revalidation and remobilization.,paraphrase_3
+FAQ031,the difference between revalidation and remobilization meaning and details,paraphrase_4
+FAQ032,Can Nigerians who studied abroad participate in NYSC?,canonical
+FAQ032,Please confirm: Can Nigerians who studied abroad participate in NYSC?,paraphrase_1
+FAQ032,I want to know whether Can Nigerians who studied abroad participate in NYSC.,paraphrase_2
+FAQ032,Is it possible that Can Nigerians who studied abroad participate in NYSC?,paraphrase_3
+FAQ032,Information about whether Can Nigerians who studied abroad participate in NYSC,paraphrase_4
+FAQ033,What academic documents do foreign-trained graduates need for NYSC?,canonical
+FAQ033,Can you explain What academic documents do foreign-trained graduates need for NYSC?,paraphrase_1
+FAQ033,Tell me more about What academic documents do foreign-trained graduates need for NYSC.,paraphrase_2
+FAQ033,I need information about What academic documents do foreign-trained graduates need for NYSC.,paraphrase_3
+FAQ033,Help me understand What academic documents do foreign-trained graduates need for NYSC.,paraphrase_4
+FAQ034,Can I use a downloaded degree certificate or transcript for foreign NYSC registration?,canonical
+FAQ034,Please confirm: Can I use a downloaded degree certificate or transcript for foreign NYSC registration?,paraphrase_1
+FAQ034,I want to know whether use a downloaded degree certificate or transcript for foreign NYSC registration.,paraphrase_2
+FAQ034,Is it possible that use a downloaded degree certificate or transcript for foreign NYSC registration?,paraphrase_3
+FAQ034,Information about whether use a downloaded degree certificate or transcript for foreign NYSC registration,paraphrase_4
+FAQ035,Do foreign-trained graduates need O'level certificates for NYSC?,canonical
+FAQ035,Please confirm: Do foreign-trained graduates need O'level certificates for NYSC?,paraphrase_1
+FAQ035,I want to know whether Do foreign-trained graduates need O'level certificates for NYSC.,paraphrase_2
+FAQ035,Is it possible that Do foreign-trained graduates need O'level certificates for NYSC?,paraphrase_3
+FAQ035,Information about whether Do foreign-trained graduates need O'level certificates for NYSC,paraphrase_4
+FAQ036,What extra document is required for graduates of Indian universities?,canonical
+FAQ036,Can you explain What extra document is required for graduates of Indian universities?,paraphrase_1
+FAQ036,Tell me more about What extra document is required for graduates of Indian universities.,paraphrase_2
+FAQ036,I need information about What extra document is required for graduates of Indian universities.,paraphrase_3
+FAQ036,Help me understand What extra document is required for graduates of Indian universities.,paraphrase_4
+FAQ037,Are online degrees accepted for NYSC mobilization?,canonical
+FAQ037,Please confirm: Are online degrees accepted for NYSC mobilization?,paraphrase_1
+FAQ037,I want to know whether Are online degrees accepted for NYSC mobilization.,paraphrase_2
+FAQ037,Is it possible that Are online degrees accepted for NYSC mobilization?,paraphrase_3
+FAQ037,Information about whether Are online degrees accepted for NYSC mobilization,paraphrase_4
+FAQ038,Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization?,canonical
+FAQ038,Please confirm: Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization?,paraphrase_1
+FAQ038,I want to know whether Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization.,paraphrase_2
+FAQ038,Is it possible that Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization?,paraphrase_3
+FAQ038,Information about whether Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization,paraphrase_4
+FAQ039,Do foreign-trained graduates undergo physical verification?,canonical
+FAQ039,Please confirm: Do foreign-trained graduates undergo physical verification?,paraphrase_1
+FAQ039,I want to know whether Do foreign-trained graduates undergo physical verification.,paraphrase_2
+FAQ039,Is it possible that Do foreign-trained graduates undergo physical verification?,paraphrase_3
+FAQ039,Information about whether Do foreign-trained graduates undergo physical verification,paraphrase_4
+FAQ040,Should a foreign-trained corps member take original credentials to camp?,canonical
+FAQ040,Can you explain Should a foreign-trained corps member take original credentials to camp?,paraphrase_1
+FAQ040,Tell me more about Should a foreign-trained corps member take original credentials to camp.,paraphrase_2
+FAQ040,I need information about Should a foreign-trained corps member take original credentials to camp.,paraphrase_3
+FAQ040,Help me understand Should a foreign-trained corps member take original credentials to camp.,paraphrase_4
+FAQ041,What happens if a foreign-trained graduate leaves camp before credential verification?,canonical
+FAQ041,Can you explain What happens if a foreign-trained graduate leaves camp before credential verification?,paraphrase_1
+FAQ041,Tell me more about What happens if a foreign-trained graduate leaves camp before credential verification.,paraphrase_2
+FAQ041,I need information about What happens if a foreign-trained graduate leaves camp before credential verification.,paraphrase_3
+FAQ041,Help me understand What happens if a foreign-trained graduate leaves camp before credential verification.,paraphrase_4
+FAQ042,Can NYSC verify a foreign institution or document it considers questionable?,canonical
+FAQ042,Please confirm: Can NYSC verify a foreign institution or document it considers questionable?,paraphrase_1
+FAQ042,I want to know whether verify a foreign institution or document it considers questionable.,paraphrase_2
+FAQ042,Is it possible that verify a foreign institution or document it considers questionable?,paraphrase_3
+FAQ042,Information about whether verify a foreign institution or document it considers questionable,paraphrase_4
+FAQ043,Where do exempted foreign-trained graduates verify their documents?,canonical
+FAQ043,Where should I go to Where do exempted foreign-trained graduates verify their documents?,paraphrase_1
+FAQ043,How can I find where to Where do exempted foreign-trained graduates verify their documents?,paraphrase_2
+FAQ043,I need the official place to Where do exempted foreign-trained graduates verify their documents.,paraphrase_3
+FAQ043,Where exactly can I Where do exempted foreign-trained graduates verify their documents?,paraphrase_4
+FAQ044,What must an excluded foreign-trained graduate do before printing an exclusion letter?,canonical
+FAQ044,Can you explain What must an excluded foreign-trained graduate do before printing an exclusion letter?,paraphrase_1
+FAQ044,Tell me more about What must an excluded foreign-trained graduate do before printing an exclusion letter.,paraphrase_2
+FAQ044,I need information about What must an excluded foreign-trained graduate do before printing an exclusion letter.,paraphrase_3
+FAQ044,Help me understand What must an excluded foreign-trained graduate do before printing an exclusion letter.,paraphrase_4
+FAQ045,What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies?,canonical
+FAQ045,Can you explain What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies?,paraphrase_1
+FAQ045,Tell me more about What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies.,paraphrase_2
+FAQ045,I need information about What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies.,paraphrase_3
+FAQ045,Help me understand What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies.,paraphrase_4
+FAQ046,Can photocopies replace original credentials during foreign-graduate verification?,canonical
+FAQ046,Please confirm: Can photocopies replace original credentials during foreign-graduate verification?,paraphrase_1
+FAQ046,I want to know whether Can photocopies replace original credentials during foreign-graduate verification.,paraphrase_2
+FAQ046,Is it possible that Can photocopies replace original credentials during foreign-graduate verification?,paraphrase_3
+FAQ046,Information about whether Can photocopies replace original credentials during foreign-graduate verification,paraphrase_4
+FAQ047,Can a married female prospective corps member request posting to her husband's state?,canonical
+FAQ047,Please confirm: Can a married female prospective corps member request posting to her husband's state?,paraphrase_1
+FAQ047,I want to know whether married female prospective corps member request posting to her husband's state.,paraphrase_2
+FAQ047,Is it possible that married female prospective corps member request posting to her husband's state?,paraphrase_3
+FAQ047,Information about whether married female prospective corps member request posting to her husband's state,paraphrase_4
+FAQ048,What documents are required for concessional posting on marital grounds?,canonical
+FAQ048,Can you explain What documents are required for concessional posting on marital grounds?,paraphrase_1
+FAQ048,Tell me more about What documents are required for concessional posting on marital grounds.,paraphrase_2
+FAQ048,I need information about What documents are required for concessional posting on marital grounds.,paraphrase_3
+FAQ048,Help me understand What documents are required for concessional posting on marital grounds.,paraphrase_4
+FAQ049,Can I request concessional deployment because of a serious health condition?,canonical
+FAQ049,Please confirm: Can I request concessional deployment because of a serious health condition?,paraphrase_1
+FAQ049,I want to know whether request concessional deployment because of a serious health condition.,paraphrase_2
+FAQ049,Is it possible that request concessional deployment because of a serious health condition?,paraphrase_3
+FAQ049,Information about whether request concessional deployment because of a serious health condition,paraphrase_4
+FAQ050,What medical evidence is required for health-based concessional posting?,canonical
+FAQ050,Can you explain What medical evidence is required for health-based concessional posting?,paraphrase_1
+FAQ050,Tell me more about What medical evidence is required for health-based concessional posting.,paraphrase_2
+FAQ050,I need information about What medical evidence is required for health-based concessional posting.,paraphrase_3
+FAQ050,Help me understand What medical evidence is required for health-based concessional posting.,paraphrase_4
+FAQ051,How long is NYSC orientation camp?,canonical
+FAQ051,How much time does NYSC orientation camp take?,paraphrase_1
+FAQ051,What is the duration of NYSC orientation camp?,paraphrase_2
+FAQ051,How many days or months is NYSC orientation camp?,paraphrase_3
+FAQ051,I want to know how long NYSC orientation camp lasts.,paraphrase_4
+FAQ052,Is NYSC orientation compulsory?,canonical
+FAQ052,Please confirm: Is NYSC orientation compulsory?,paraphrase_1
+FAQ052,I want to know whether orientation compulsory.,paraphrase_2
+FAQ052,Is it possible that orientation compulsory?,paraphrase_3
+FAQ052,Information about whether orientation compulsory,paraphrase_4
+FAQ053,What is the purpose of NYSC orientation camp?,canonical
+FAQ053,Can you explain the purpose of NYSC orientation camp?,paraphrase_1
+FAQ053,Tell me about the purpose of NYSC orientation camp.,paraphrase_2
+FAQ053,I need information about the purpose of NYSC orientation camp.,paraphrase_3
+FAQ053,the purpose of NYSC orientation camp meaning and details,paraphrase_4
+FAQ054,What activities take place during NYSC orientation?,canonical
+FAQ054,Can you explain What activities take place during NYSC orientation?,paraphrase_1
+FAQ054,Tell me more about What activities take place during NYSC orientation.,paraphrase_2
+FAQ054,I need information about What activities take place during NYSC orientation.,paraphrase_3
+FAQ054,Help me understand What activities take place during NYSC orientation.,paraphrase_4
+FAQ055,Do medical graduates need their professional practice licence at camp?,canonical
+FAQ055,Please confirm: Do medical graduates need their professional practice licence at camp?,paraphrase_1
+FAQ055,I want to know whether Do medical graduates need their professional practice licence at camp.,paraphrase_2
+FAQ055,Is it possible that Do medical graduates need their professional practice licence at camp?,paraphrase_3
+FAQ055,Information about whether Do medical graduates need their professional practice licence at camp,paraphrase_4
+FAQ056,Why should I remember the fingers used during NYSC biometric registration?,canonical
+FAQ056,Can you explain why I remember the fingers used during NYSC biometric registration?,paraphrase_1
+FAQ056,What is the reason I remember the fingers used during NYSC biometric registration?,paraphrase_2
+FAQ056,I want to understand why I remember the fingers used during NYSC biometric registration.,paraphrase_3
+FAQ056,Why exactly I remember the fingers used during NYSC biometric registration?,paraphrase_4
+FAQ057,When do I know the state where NYSC has deployed me?,canonical
+FAQ057,At what time or stage know the state where NYSC has deployed me?,paraphrase_1
+FAQ057,How do I know when know the state where NYSC has deployed me?,paraphrase_2
+FAQ057,When exactly know the state where NYSC has deployed me?,paraphrase_3
+FAQ057,I need information on when know the state where NYSC has deployed me.,paraphrase_4
+FAQ058,What is an NYSC call-up letter?,canonical
+FAQ058,Can you explain an NYSC call-up letter?,paraphrase_1
+FAQ058,Tell me about an NYSC call-up letter.,paraphrase_2
+FAQ058,I need information about an NYSC call-up letter.,paraphrase_3
+FAQ058,an NYSC call-up letter meaning and details,paraphrase_4
+FAQ059,Can I print my NYSC call-up letter online?,canonical
+FAQ059,Please confirm: Can I print my NYSC call-up letter online?,paraphrase_1
+FAQ059,I want to know whether print my NYSC call-up letter online.,paraphrase_2
+FAQ059,Is it possible that print my NYSC call-up letter online?,paraphrase_3
+FAQ059,Information about whether print my NYSC call-up letter online,paraphrase_4
+FAQ060,When should I report to NYSC orientation camp?,canonical
+FAQ060,At what time or stage report to NYSC orientation camp?,paraphrase_1
+FAQ060,How do I know when report to NYSC orientation camp?,paraphrase_2
+FAQ060,When exactly report to NYSC orientation camp?,paraphrase_3
+FAQ060,I need information on when report to NYSC orientation camp.,paraphrase_4
+FAQ061,Where can I find my NYSC orientation camp address?,canonical
+FAQ061,Where should I go to find my NYSC orientation camp address?,paraphrase_1
+FAQ061,How can I find where to find my NYSC orientation camp address?,paraphrase_2
+FAQ061,I need the official place to find my NYSC orientation camp address.,paraphrase_3
+FAQ061,Where exactly can I find my NYSC orientation camp address?,paraphrase_4
+FAQ062,When do corps members receive their PPA?,canonical
+FAQ062,At what time or stage corps members receive their PPA?,paraphrase_1
+FAQ062,How do I know when corps members receive their PPA?,paraphrase_2
+FAQ062,When exactly corps members receive their PPA?,paraphrase_3
+FAQ062,I need information on when corps members receive their PPA.,paraphrase_4
+FAQ063,What sectors does NYSC prioritize for primary assignment?,canonical
+FAQ063,Can you explain What sectors does NYSC prioritize for primary assignment?,paraphrase_1
+FAQ063,Tell me more about What sectors does NYSC prioritize for primary assignment.,paraphrase_2
+FAQ063,I need information about What sectors does NYSC prioritize for primary assignment.,paraphrase_3
+FAQ063,Help me understand What sectors does NYSC prioritize for primary assignment.,paraphrase_4
+FAQ064,Does NYSC consider my course or specialization when posting me to a PPA?,canonical
+FAQ064,Please confirm: Does NYSC consider my course or specialization when posting me to a PPA?,paraphrase_1
+FAQ064,I want to know whether consider my course or specialization when posting me to a PPA.,paraphrase_2
+FAQ064,Is it possible that consider my course or specialization when posting me to a PPA?,paraphrase_3
+FAQ064,Information about whether consider my course or specialization when posting me to a PPA,paraphrase_4
+FAQ065,Can NYSC post corps members to the private sector?,canonical
+FAQ065,Please confirm: Can NYSC post corps members to the private sector?,paraphrase_1
+FAQ065,I want to know whether post corps members to the private sector.,paraphrase_2
+FAQ065,Is it possible that post corps members to the private sector?,paraphrase_3
+FAQ065,Information about whether post corps members to the private sector,paraphrase_4
+FAQ066,What should I do after receiving my PPA posting?,canonical
+FAQ066,Can you explain What should I do after receiving my PPA posting?,paraphrase_1
+FAQ066,Tell me more about What should I do after receiving my PPA posting.,paraphrase_2
+FAQ066,I need information about What should I do after receiving my PPA posting.,paraphrase_3
+FAQ066,Help me understand What should I do after receiving my PPA posting.,paraphrase_4
+FAQ067,What is NYSC relocation or redeployment?,canonical
+FAQ067,Can you explain NYSC relocation or redeployment?,paraphrase_1
+FAQ067,Tell me about NYSC relocation or redeployment.,paraphrase_2
+FAQ067,I need information about NYSC relocation or redeployment.,paraphrase_3
+FAQ067,NYSC relocation or redeployment meaning and details,paraphrase_4
+FAQ068,Can I apply for relocation after orientation camp?,canonical
+FAQ068,Please confirm: Can I apply for relocation after orientation camp?,paraphrase_1
+FAQ068,I want to know whether apply for relocation after orientation camp.,paraphrase_2
+FAQ068,Is it possible that apply for relocation after orientation camp?,paraphrase_3
+FAQ068,Information about whether apply for relocation after orientation camp,paraphrase_4
+FAQ069,Can a married female corps member relocate to her husband's state?,canonical
+FAQ069,Please confirm: Can a married female corps member relocate to her husband's state?,paraphrase_1
+FAQ069,I want to know whether married female corps member relocate to her husband's state.,paraphrase_2
+FAQ069,Is it possible that married female corps member relocate to her husband's state?,paraphrase_3
+FAQ069,Information about whether married female corps member relocate to her husband's state,paraphrase_4
+FAQ070,Can I relocate on health grounds?,canonical
+FAQ070,Please confirm: Can I relocate on health grounds?,paraphrase_1
+FAQ070,I want to know whether relocate on health grounds.,paraphrase_2
+FAQ070,Is it possible that relocate on health grounds?,paraphrase_3
+FAQ070,Information about whether relocate on health grounds,paraphrase_4
+FAQ071,Is there a time limit for NYSC relocation?,canonical
+FAQ071,Please confirm: Is there a time limit for NYSC relocation?,paraphrase_1
+FAQ071,I want to know whether a time limit for NYSC relocation.,paraphrase_2
+FAQ071,Is it possible that a time limit for NYSC relocation?,paraphrase_3
+FAQ071,Information about whether a time limit for NYSC relocation,paraphrase_4
+FAQ072,Where can I print an approved relocation letter?,canonical
+FAQ072,Where should I go to print an approved relocation letter?,paraphrase_1
+FAQ072,How can I find where to print an approved relocation letter?,paraphrase_2
+FAQ072,I need the official place to print an approved relocation letter.,paraphrase_3
+FAQ072,Where exactly can I print an approved relocation letter?,paraphrase_4
+FAQ073,Can I print a PPA letter after reposting?,canonical
+FAQ073,Please confirm: Can I print a PPA letter after reposting?,paraphrase_1
+FAQ073,I want to know whether print a PPA letter after reposting.,paraphrase_2
+FAQ073,Is it possible that print a PPA letter after reposting?,paraphrase_3
+FAQ073,Information about whether print a PPA letter after reposting,paraphrase_4
+FAQ074,Does NYSC encourage rural posting?,canonical
+FAQ074,Please confirm: Does NYSC encourage rural posting?,paraphrase_1
+FAQ074,I want to know whether encourage rural posting.,paraphrase_2
+FAQ074,Is it possible that encourage rural posting?,paraphrase_3
+FAQ074,Information about whether encourage rural posting,paraphrase_4
+FAQ075,What is expected of me at my Place of Primary Assignment?,canonical
+FAQ075,Can you explain expected of me at my Place of Primary Assignment?,paraphrase_1
+FAQ075,Tell me about expected of me at my Place of Primary Assignment.,paraphrase_2
+FAQ075,I need information about expected of me at my Place of Primary Assignment.,paraphrase_3
+FAQ075,expected of me at my Place of Primary Assignment meaning and details,paraphrase_4
+FAQ076,Can I simply move to another state if I dislike my deployment?,canonical
+FAQ076,Please confirm: Can I simply move to another state if I dislike my deployment?,paraphrase_1
+FAQ076,I want to know whether simply move to another state if I dislike my deployment.,paraphrase_2
+FAQ076,Is it possible that simply move to another state if I dislike my deployment?,paraphrase_3
+FAQ076,Information about whether simply move to another state if I dislike my deployment,paraphrase_4
+FAQ077,Why is Community Development Service important?,canonical
+FAQ077,Can you explain why Community Development Service important?,paraphrase_1
+FAQ077,What is the reason Community Development Service important?,paraphrase_2
+FAQ077,I want to understand why Community Development Service important.,paraphrase_3
+FAQ077,Why exactly Community Development Service important?,paraphrase_4
+FAQ078,What kinds of projects can corps members do through CDS?,canonical
+FAQ078,Can you explain What kinds of projects can corps members do through CDS?,paraphrase_1
+FAQ078,Tell me more about What kinds of projects can corps members do through CDS.,paraphrase_2
+FAQ078,I need information about What kinds of projects can corps members do through CDS.,paraphrase_3
+FAQ078,Help me understand What kinds of projects can corps members do through CDS.,paraphrase_4
+FAQ079,How should a corps member choose an individual CDS project?,canonical
+FAQ079,What is the process to How should a corps member choose an individual CDS project?,paraphrase_1
+FAQ079,Please explain how to How should a corps member choose an individual CDS project.,paraphrase_2
+FAQ079,I need help with how to How should a corps member choose an individual CDS project.,paraphrase_3
+FAQ079,Steps for How should a corps member choose an individual CDS project,paraphrase_4
+FAQ080,Are there organized NYSC CDS groups?,canonical
+FAQ080,Please confirm: Are there organized NYSC CDS groups?,paraphrase_1
+FAQ080,I want to know whether Are there organized NYSC CDS groups.,paraphrase_2
+FAQ080,Is it possible that Are there organized NYSC CDS groups?,paraphrase_3
+FAQ080,Information about whether Are there organized NYSC CDS groups,paraphrase_4
+FAQ081,Can CDS involve health education or community outreach?,canonical
+FAQ081,Please confirm: Can CDS involve health education or community outreach?,paraphrase_1
+FAQ081,I want to know whether Can CDS involve health education or community outreach.,paraphrase_2
+FAQ081,Is it possible that Can CDS involve health education or community outreach?,paraphrase_3
+FAQ081,Information about whether Can CDS involve health education or community outreach,paraphrase_4
+FAQ082,What does SAED teach corps members?,canonical
+FAQ082,Can you explain SAED teach corps members?,paraphrase_1
+FAQ082,Tell me about SAED teach corps members.,paraphrase_2
+FAQ082,I need information about SAED teach corps members.,paraphrase_3
+FAQ082,SAED teach corps members meaning and details,paraphrase_4
+FAQ083,Is SAED only an orientation-camp activity?,canonical
+FAQ083,Please confirm: Is SAED only an orientation-camp activity?,paraphrase_1
+FAQ083,I want to know whether SAED only an orientation-camp activity.,paraphrase_2
+FAQ083,Is it possible that SAED only an orientation-camp activity?,paraphrase_3
+FAQ083,Information about whether SAED only an orientation-camp activity,paraphrase_4
+FAQ084,Can SAED help corps members find funding opportunities?,canonical
+FAQ084,Please confirm: Can SAED help corps members find funding opportunities?,paraphrase_1
+FAQ084,I want to know whether Can SAED help corps members find funding opportunities.,paraphrase_2
+FAQ084,Is it possible that Can SAED help corps members find funding opportunities?,paraphrase_3
+FAQ084,Information about whether Can SAED help corps members find funding opportunities,paraphrase_4
+FAQ085,Does NYSC work with outside organizations on entrepreneurship training?,canonical
+FAQ085,Please confirm: Does NYSC work with outside organizations on entrepreneurship training?,paraphrase_1
+FAQ085,I want to know whether work with outside organizations on entrepreneurship training.,paraphrase_2
+FAQ085,Is it possible that work with outside organizations on entrepreneurship training?,paraphrase_3
+FAQ085,Information about whether work with outside organizations on entrepreneurship training,paraphrase_4
+FAQ086,Can corps members use their own skills to solve community problems?,canonical
+FAQ086,Please confirm: Can corps members use their own skills to solve community problems?,paraphrase_1
+FAQ086,I want to know whether use their own skills to solve community problems.,paraphrase_2
+FAQ086,Is it possible that use their own skills to solve community problems?,paraphrase_3
+FAQ086,Information about whether use their own skills to solve community problems,paraphrase_4
+FAQ087,What happens at the end of the NYSC service year?,canonical
+FAQ087,Can you explain What happens at the end of the NYSC service year?,paraphrase_1
+FAQ087,Tell me more about What happens at the end of the NYSC service year.,paraphrase_2
+FAQ087,I need information about What happens at the end of the NYSC service year.,paraphrase_3
+FAQ087,Help me understand What happens at the end of the NYSC service year.,paraphrase_4
+FAQ088,What are the requirements for receiving a Certificate of National Service?,canonical
+FAQ088,Can you explain the requirements for receiving a Certificate of National Service?,paraphrase_1
+FAQ088,Tell me about the requirements for receiving a Certificate of National Service.,paraphrase_2
+FAQ088,I need information about the requirements for receiving a Certificate of National Service.,paraphrase_3
+FAQ088,the requirements for receiving a Certificate of National Service meaning and details,paraphrase_4
+FAQ089,What is an NYSC Certificate of Exemption?,canonical
+FAQ089,Can you explain an NYSC Certificate of Exemption?,paraphrase_1
+FAQ089,Tell me about an NYSC Certificate of Exemption.,paraphrase_2
+FAQ089,I need information about an NYSC Certificate of Exemption.,paraphrase_3
+FAQ089,an NYSC Certificate of Exemption meaning and details,paraphrase_4
+FAQ090,Who may qualify for NYSC exemption because of age?,canonical
+FAQ090,Which people qualify for NYSC exemption because of age?,paraphrase_1
+FAQ090,Who exactly qualify for NYSC exemption because of age?,paraphrase_2
+FAQ090,Tell me who qualify for NYSC exemption because of age.,paraphrase_3
+FAQ090,I need to know who qualify for NYSC exemption because of age.,paraphrase_4
+FAQ091,Are members of the Armed Forces or Police ever exempt from NYSC?,canonical
+FAQ091,Please confirm: Are members of the Armed Forces or Police ever exempt from NYSC?,paraphrase_1
+FAQ091,I want to know whether Are members of the Armed Forces or Police ever exempt from NYSC.,paraphrase_2
+FAQ091,Is it possible that Are members of the Armed Forces or Police ever exempt from NYSC?,paraphrase_3
+FAQ091,Information about whether Are members of the Armed Forces or Police ever exempt from NYSC,paraphrase_4
+FAQ092,Can a person with a national honour be exempt from NYSC?,canonical
+FAQ092,Please confirm: Can a person with a national honour be exempt from NYSC?,paraphrase_1
+FAQ092,I want to know whether person with a national honour be exempt from NYSC.,paraphrase_2
+FAQ092,Is it possible that person with a national honour be exempt from NYSC?,paraphrase_3
+FAQ092,Information about whether person with a national honour be exempt from NYSC,paraphrase_4
+FAQ093,Where does a home-trained graduate collect an NYSC Certificate of Exemption?,canonical
+FAQ093,Where should I go to a home-trained graduate collect an NYSC Certificate of Exemption?,paraphrase_1
+FAQ093,How can I find where to a home-trained graduate collect an NYSC Certificate of Exemption?,paraphrase_2
+FAQ093,I need the official place to a home-trained graduate collect an NYSC Certificate of Exemption.,paraphrase_3
+FAQ093,Where exactly can I a home-trained graduate collect an NYSC Certificate of Exemption?,paraphrase_4
+FAQ094,Where does a foreign-trained graduate collect an NYSC Certificate of Exemption?,canonical
+FAQ094,Where should I go to a foreign-trained graduate collect an NYSC Certificate of Exemption?,paraphrase_1
+FAQ094,How can I find where to a foreign-trained graduate collect an NYSC Certificate of Exemption?,paraphrase_2
+FAQ094,I need the official place to a foreign-trained graduate collect an NYSC Certificate of Exemption.,paraphrase_3
+FAQ094,Where exactly can I a foreign-trained graduate collect an NYSC Certificate of Exemption?,paraphrase_4
+FAQ095,What is an NYSC Letter of Exclusion?,canonical
+FAQ095,Can you explain an NYSC Letter of Exclusion?,paraphrase_1
+FAQ095,Tell me about an NYSC Letter of Exclusion.,paraphrase_2
+FAQ095,I need information about an NYSC Letter of Exclusion.,paraphrase_3
+FAQ095,an NYSC Letter of Exclusion meaning and details,paraphrase_4
+FAQ096,How does a part-time graduate obtain an NYSC Letter of Exclusion?,canonical
+FAQ096,What is the process to a part-time graduate obtain an NYSC Letter of Exclusion?,paraphrase_1
+FAQ096,Please explain how to a part-time graduate obtain an NYSC Letter of Exclusion.,paraphrase_2
+FAQ096,I need help with how to a part-time graduate obtain an NYSC Letter of Exclusion.,paraphrase_3
+FAQ096,Steps for a part-time graduate obtain an NYSC Letter of Exclusion,paraphrase_4
+FAQ097,Does NYSC still issue temporary Letters of Exclusion?,canonical
+FAQ097,Please confirm: Does NYSC still issue temporary Letters of Exclusion?,paraphrase_1
+FAQ097,I want to know whether still issue temporary Letters of Exclusion.,paraphrase_2
+FAQ097,Is it possible that still issue temporary Letters of Exclusion?,paraphrase_3
+FAQ097,Information about whether still issue temporary Letters of Exclusion,paraphrase_4
+FAQ098,Can NYSC certificates be verified?,canonical
+FAQ098,Please confirm: Can NYSC certificates be verified?,paraphrase_1
+FAQ098,I want to know whether certificates be verified.,paraphrase_2
+FAQ098,Is it possible that certificates be verified?,paraphrase_3
+FAQ098,Information about whether certificates be verified,paraphrase_4
+FAQ099,What happens to an unclaimed Certificate of National Service after passing out?,canonical
+FAQ099,Can you explain What happens to an unclaimed Certificate of National Service after passing out?,paraphrase_1
+FAQ099,Tell me more about What happens to an unclaimed Certificate of National Service after passing out.,paraphrase_2
+FAQ099,I need information about What happens to an unclaimed Certificate of National Service after passing out.,paraphrase_3
+FAQ099,Help me understand What happens to an unclaimed Certificate of National Service after passing out.,paraphrase_4
+FAQ100,What if my Certificate of National Service is lost?,canonical
+FAQ100,Can you explain What if my Certificate of National Service is lost?,paraphrase_1
+FAQ100,Tell me more about What if my Certificate of National Service is lost.,paraphrase_2
+FAQ100,I need information about What if my Certificate of National Service is lost.,paraphrase_3
+FAQ100,Help me understand What if my Certificate of National Service is lost.,paraphrase_4
+FAQ101,What if my Certificate of Exemption or Letter of Exclusion is lost?,canonical
+FAQ101,Can you explain What if my Certificate of Exemption or Letter of Exclusion is lost?,paraphrase_1
+FAQ101,Tell me more about What if my Certificate of Exemption or Letter of Exclusion is lost.,paraphrase_2
+FAQ101,I need information about What if my Certificate of Exemption or Letter of Exclusion is lost.,paraphrase_3
+FAQ101,Help me understand What if my Certificate of Exemption or Letter of Exclusion is lost.,paraphrase_4
+FAQ102,What is the official NYSC website?,canonical
+FAQ102,Can you explain the official NYSC website?,paraphrase_1
+FAQ102,Tell me about the official NYSC website.,paraphrase_2
+FAQ102,I need information about the official NYSC website.,paraphrase_3
+FAQ102,the official NYSC website meaning and details,paraphrase_4
+FAQ103,Where can I register for NYSC?,canonical
+FAQ103,Where should I go to register for NYSC?,paraphrase_1
+FAQ103,How can I find where to register for NYSC?,paraphrase_2
+FAQ103,I need the official place to register for NYSC.,paraphrase_3
+FAQ103,Where exactly can I register for NYSC?,paraphrase_4
+FAQ104,Where can I log in to my NYSC dashboard?,canonical
+FAQ104,Where should I go to log in to my NYSC dashboard?,paraphrase_1
+FAQ104,How can I find where to log in to my NYSC dashboard?,paraphrase_2
+FAQ104,I need the official place to log in to my NYSC dashboard.,paraphrase_3
+FAQ104,Where exactly can I log in to my NYSC dashboard?,paraphrase_4
+FAQ105,Where can I check the NYSC Senate list?,canonical
+FAQ105,Where should I go to check the NYSC Senate list?,paraphrase_1
+FAQ105,How can I find where to check the NYSC Senate list?,paraphrase_2
+FAQ105,I need the official place to check the NYSC Senate list.,paraphrase_3
+FAQ105,Where exactly can I check the NYSC Senate list?,paraphrase_4
+FAQ106,Where can I check the NYSC mobilization timetable?,canonical
+FAQ106,Where should I go to check the NYSC mobilization timetable?,paraphrase_1
+FAQ106,How can I find where to check the NYSC mobilization timetable?,paraphrase_2
+FAQ106,I need the official place to check the NYSC mobilization timetable.,paraphrase_3
+FAQ106,Where exactly can I check the NYSC mobilization timetable?,paraphrase_4
