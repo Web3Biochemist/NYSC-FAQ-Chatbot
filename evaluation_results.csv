@@ -1,0 +1,213 @@
+faq_id,test_question,expected_faq_id,test_type,predicted_faq_id,similarity,correct
+FAQ001,Could you tell me what NYSC?,FAQ001,heldout_1,FAQ001,1.0,True
+FAQ001,I'd like to understand NYSC.,FAQ001,heldout_2,FAQ001,1.0,True
+FAQ002,What is the purpose or reason NYSC established?,FAQ002,heldout_1,FAQ002,0.822003931130679,True
+FAQ002,Could you clarify why NYSC established?,FAQ002,heldout_2,FAQ002,1.0,True
+FAQ003,What's the expected duration of the NYSC service year?,FAQ003,heldout_1,FAQ003,0.6801363460475544,True
+FAQ003,How long should the NYSC service year normally take?,FAQ003,heldout_2,FAQ003,1.0,True
+FAQ004,Could you tell me what the four main parts of the NYSC service year?,FAQ004,heldout_1,FAQ004,1.0000000000000004,True
+FAQ004,I'd like to understand the four main parts of the NYSC service year.,FAQ004,heldout_2,FAQ004,1.0000000000000004,True
+FAQ005,Which category of people a Prospective Corps Member (PCM)?,FAQ005,heldout_1,FAQ005,1.0000000000000002,True
+FAQ005,Who qualifies or is expected to a Prospective Corps Member (PCM)?,FAQ005,heldout_2,FAQ005,0.9173758381902998,True
+FAQ006,Which official place can I use to get official NYSC information?,FAQ006,heldout_1,FAQ006,0.85202415577702,True
+FAQ006,Where should someone get official NYSC information?,FAQ006,heldout_2,FAQ006,1.0,True
+FAQ007,Is have offices in every state allowed or possible?,FAQ007,heldout_1,FAQ007,0.7479497937903834,True
+FAQ007,Could you confirm whether have offices in every state?,FAQ007,heldout_2,FAQ007,0.7479497937903834,True
+FAQ008,Could you tell me what PPA mean in NYSC?,FAQ008,heldout_1,FAQ009,0.5623694337216021,False
+FAQ008,I'd like to understand PPA mean in NYSC.,FAQ008,heldout_2,FAQ009,0.5623694337216021,False
+FAQ009,Could you tell me what CDS mean in NYSC?,FAQ009,heldout_1,FAQ009,0.8506477758757377,True
+FAQ009,I'd like to understand CDS mean in NYSC.,FAQ009,heldout_2,FAQ009,0.8506477758757377,True
+FAQ010,Could you tell me what SAED in NYSC?,FAQ010,heldout_1,FAQ010,1.0,True
+FAQ010,I'd like to understand SAED in NYSC.,FAQ010,heldout_2,FAQ010,1.0,True
+FAQ011,How would someone navigate to the different NYSC portals and online services?,FAQ011,heldout_1,FAQ011,1.0,True
+FAQ011,What should I do if I want to navigate to the different NYSC portals and online services?,FAQ011,heldout_2,FAQ011,1.0,True
+FAQ012,Which category of people register for NYSC online?,FAQ012,heldout_1,FAQ012,1.0,True
+FAQ012,Who qualifies or is expected to register for NYSC online?,FAQ012,heldout_2,FAQ012,0.8498124618640032,True
+FAQ013,Could you tell me what I need before starting NYSC online registration?,FAQ013,heldout_1,FAQ013,1.0000000000000004,True
+FAQ013,I'd like to understand I need before starting NYSC online registration.,FAQ013,heldout_2,FAQ013,1.0000000000000004,True
+FAQ014,How would someone register for NYSC online?,FAQ014,heldout_1,FAQ012,1.0,False
+FAQ014,What should I do if I want to register for NYSC online?,FAQ014,heldout_2,FAQ012,1.0,False
+FAQ015,Is Can someone register for NYSC on my behalf allowed or possible?,FAQ015,heldout_1,FAQ015,1.0,True
+FAQ015,Could you confirm whether Can someone register for NYSC on my behalf?,FAQ015,heldout_2,FAQ015,1.0,True
+FAQ016,What is the purpose or reason my name not on the NYSC Senate list?,FAQ016,heldout_1,FAQ016,0.8807465334687286,True
+FAQ016,Could you clarify why my name not on the NYSC Senate list?,FAQ016,heldout_2,FAQ016,1.0000000000000002,True
+FAQ017,Could you tell me what What should I do if my matriculation or JAMB number already exists on the NYSC portal?,FAQ017,heldout_1,FAQ017,1.0,True
+FAQ017,I'd like to understand What should I do if my matriculation or JAMB number already exists on the NYSC portal.,FAQ017,heldout_2,FAQ017,1.0,True
+FAQ018,Is need a functional email address for NYSC registration allowed or possible?,FAQ018,heldout_1,FAQ018,1.0000000000000004,True
+FAQ018,Could you confirm whether need a functional email address for NYSC registration?,FAQ018,heldout_2,FAQ018,1.0000000000000004,True
+FAQ019,Is use any phone number for NYSC registration allowed or possible?,FAQ019,heldout_1,FAQ019,1.0000000000000002,True
+FAQ019,Could you confirm whether use any phone number for NYSC registration?,FAQ019,heldout_2,FAQ019,1.0000000000000002,True
+FAQ020,Could you tell me what What type of passport photograph should I upload for NYSC registration?,FAQ020,heldout_1,FAQ020,1.0000000000000004,True
+FAQ020,I'd like to understand What type of passport photograph should I upload for NYSC registration.,FAQ020,heldout_2,FAQ020,1.0000000000000004,True
+FAQ021,Could you tell me what What happens if I submit fake documents to NYSC?,FAQ021,heldout_1,FAQ021,1.0,True
+FAQ021,I'd like to understand What happens if I submit fake documents to NYSC.,FAQ021,heldout_2,FAQ021,1.0,True
+FAQ022,Could you tell me what NYSC biometric registration?,FAQ022,heldout_1,FAQ022,1.0,True
+FAQ022,I'd like to understand NYSC biometric registration.,FAQ022,heldout_2,FAQ022,1.0,True
+FAQ023,Could you tell me what What happens if my biometrics cannot be verified at camp?,FAQ023,heldout_1,FAQ023,1.0,True
+FAQ023,I'd like to understand What happens if my biometrics cannot be verified at camp.,FAQ023,heldout_2,FAQ023,1.0,True
+FAQ024,Could you tell me what the NYSC mobilization timetable?,FAQ024,heldout_1,FAQ024,1.0,True
+FAQ024,I'd like to understand the NYSC mobilization timetable.,FAQ024,heldout_2,FAQ024,1.0,True
+FAQ025,Is part-time graduate register on the NYSC portal allowed or possible?,FAQ025,heldout_1,FAQ025,1.0,True
+FAQ025,Could you confirm whether part-time graduate register on the NYSC portal?,FAQ025,heldout_2,FAQ025,1.0,True
+FAQ026,Could you tell me what What can I do on my NYSC dashboard after registration?,FAQ026,heldout_1,FAQ026,1.0,True
+FAQ026,I'd like to understand What can I do on my NYSC dashboard after registration.,FAQ026,heldout_2,FAQ026,1.0,True
+FAQ027,Is correct a spelling mistake in my name after NYSC registration allowed or possible?,FAQ027,heldout_1,FAQ027,1.0000000000000002,True
+FAQ027,Could you confirm whether correct a spelling mistake in my name after NYSC registration?,FAQ027,heldout_2,FAQ027,1.0000000000000002,True
+FAQ028,Is correct my date of birth on the NYSC portal allowed or possible?,FAQ028,heldout_1,FAQ028,1.0,True
+FAQ028,Could you confirm whether correct my date of birth on the NYSC portal?,FAQ028,heldout_2,FAQ028,1.0,True
+FAQ029,Is correct my course of study after registration allowed or possible?,FAQ029,heldout_1,FAQ029,1.0000000000000002,True
+FAQ029,Could you confirm whether correct my course of study after registration?,FAQ029,heldout_2,FAQ029,1.0000000000000002,True
+FAQ030,Could you tell me what fresh registration on the NYSC portal?,FAQ030,heldout_1,FAQ030,1.0000000000000002,True
+FAQ030,I'd like to understand fresh registration on the NYSC portal.,FAQ030,heldout_2,FAQ030,1.0000000000000002,True
+FAQ031,Could you tell me what the difference between revalidation and remobilization?,FAQ031,heldout_1,FAQ031,1.0000000000000002,True
+FAQ031,I'd like to understand the difference between revalidation and remobilization.,FAQ031,heldout_2,FAQ031,1.0000000000000002,True
+FAQ032,Is Can Nigerians who studied abroad participate in NYSC allowed or possible?,FAQ032,heldout_1,FAQ032,1.0000000000000004,True
+FAQ032,Could you confirm whether Can Nigerians who studied abroad participate in NYSC?,FAQ032,heldout_2,FAQ032,1.0000000000000004,True
+FAQ033,Could you tell me what What academic documents do foreign-trained graduates need for NYSC?,FAQ033,heldout_1,FAQ033,1.0,True
+FAQ033,I'd like to understand What academic documents do foreign-trained graduates need for NYSC.,FAQ033,heldout_2,FAQ033,1.0,True
+FAQ034,Is use a downloaded degree certificate or transcript for foreign NYSC registration allowed or possible?,FAQ034,heldout_1,FAQ034,1.0000000000000002,True
+FAQ034,Could you confirm whether use a downloaded degree certificate or transcript for foreign NYSC registration?,FAQ034,heldout_2,FAQ034,1.0000000000000002,True
+FAQ035,Is Do foreign-trained graduates need O'level certificates for NYSC allowed or possible?,FAQ035,heldout_1,FAQ035,1.0000000000000002,True
+FAQ035,Could you confirm whether Do foreign-trained graduates need O'level certificates for NYSC?,FAQ035,heldout_2,FAQ035,1.0000000000000002,True
+FAQ036,Could you tell me what What extra document is required for graduates of Indian universities?,FAQ036,heldout_1,FAQ036,1.0,True
+FAQ036,I'd like to understand What extra document is required for graduates of Indian universities.,FAQ036,heldout_2,FAQ036,1.0,True
+FAQ037,Is Are online degrees accepted for NYSC mobilization allowed or possible?,FAQ037,heldout_1,FAQ037,0.9999999999999998,True
+FAQ037,Could you confirm whether Are online degrees accepted for NYSC mobilization?,FAQ037,heldout_2,FAQ037,0.9999999999999998,True
+FAQ038,Is Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization allowed or possible?,FAQ038,heldout_1,FAQ038,0.9999999999999999,True
+FAQ038,Could you confirm whether Are professional certificates such as ACCA accepted as the degree qualification for NYSC mobilization?,FAQ038,heldout_2,FAQ038,0.9999999999999999,True
+FAQ039,Is Do foreign-trained graduates undergo physical verification allowed or possible?,FAQ039,heldout_1,FAQ039,1.0000000000000002,True
+FAQ039,Could you confirm whether Do foreign-trained graduates undergo physical verification?,FAQ039,heldout_2,FAQ039,1.0000000000000002,True
+FAQ040,What should I know about Should a foreign-trained corps member take original credentials to camp?,FAQ040,heldout_1,FAQ040,0.9479815917323428,True
+FAQ040,Could you give me details on Should a foreign-trained corps member take original credentials to camp?,FAQ040,heldout_2,FAQ040,0.9999999999999999,True
+FAQ041,Could you tell me what What happens if a foreign-trained graduate leaves camp before credential verification?,FAQ041,heldout_1,FAQ041,0.9999999999999998,True
+FAQ041,I'd like to understand What happens if a foreign-trained graduate leaves camp before credential verification.,FAQ041,heldout_2,FAQ041,0.9999999999999998,True
+FAQ042,Is verify a foreign institution or document it considers questionable allowed or possible?,FAQ042,heldout_1,FAQ042,0.9502206805359893,True
+FAQ042,Could you confirm whether verify a foreign institution or document it considers questionable?,FAQ042,heldout_2,FAQ042,0.9502206805359893,True
+FAQ043,Which official place can I use to Where do exempted foreign-trained graduates verify their documents?,FAQ043,heldout_1,FAQ043,0.8740387500281738,True
+FAQ043,Where should someone Where do exempted foreign-trained graduates verify their documents?,FAQ043,heldout_2,FAQ043,1.0000000000000002,True
+FAQ044,Could you tell me what What must an excluded foreign-trained graduate do before printing an exclusion letter?,FAQ044,heldout_1,FAQ044,1.0000000000000004,True
+FAQ044,I'd like to understand What must an excluded foreign-trained graduate do before printing an exclusion letter.,FAQ044,heldout_2,FAQ044,1.0000000000000004,True
+FAQ045,Could you tell me what What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies?,FAQ045,heldout_1,FAQ045,1.0000000000000002,True
+FAQ045,I'd like to understand What documents are required from foreign-trained graduates serving in the Armed Forces or specified security agencies.,FAQ045,heldout_2,FAQ045,1.0000000000000002,True
+FAQ046,Is Can photocopies replace original credentials during foreign-graduate verification allowed or possible?,FAQ046,heldout_1,FAQ046,1.0,True
+FAQ046,Could you confirm whether Can photocopies replace original credentials during foreign-graduate verification?,FAQ046,heldout_2,FAQ046,1.0,True
+FAQ047,Is married female prospective corps member request posting to her husband's state allowed or possible?,FAQ047,heldout_1,FAQ047,1.0000000000000002,True
+FAQ047,Could you confirm whether married female prospective corps member request posting to her husband's state?,FAQ047,heldout_2,FAQ047,1.0000000000000002,True
+FAQ048,Could you tell me what What documents are required for concessional posting on marital grounds?,FAQ048,heldout_1,FAQ048,1.0000000000000002,True
+FAQ048,I'd like to understand What documents are required for concessional posting on marital grounds.,FAQ048,heldout_2,FAQ048,1.0000000000000002,True
+FAQ049,Is request concessional deployment because of a serious health condition allowed or possible?,FAQ049,heldout_1,FAQ049,1.0,True
+FAQ049,Could you confirm whether request concessional deployment because of a serious health condition?,FAQ049,heldout_2,FAQ049,1.0,True
+FAQ050,Could you tell me what What medical evidence is required for health-based concessional posting?,FAQ050,heldout_1,FAQ050,1.0000000000000002,True
+FAQ050,I'd like to understand What medical evidence is required for health-based concessional posting.,FAQ050,heldout_2,FAQ050,1.0000000000000002,True
+FAQ051,What's the expected duration of NYSC orientation camp?,FAQ051,heldout_1,FAQ051,0.6154626025095808,True
+FAQ051,How long should NYSC orientation camp normally take?,FAQ051,heldout_2,FAQ051,1.0,True
+FAQ052,Is orientation compulsory allowed or possible?,FAQ052,heldout_1,FAQ052,0.8913037135129092,True
+FAQ052,Could you confirm whether orientation compulsory?,FAQ052,heldout_2,FAQ052,0.8913037135129092,True
+FAQ053,Could you tell me what the purpose of NYSC orientation camp?,FAQ053,heldout_1,FAQ053,1.0,True
+FAQ053,I'd like to understand the purpose of NYSC orientation camp.,FAQ053,heldout_2,FAQ053,1.0,True
+FAQ054,Could you tell me what What activities take place during NYSC orientation?,FAQ054,heldout_1,FAQ054,1.0000000000000002,True
+FAQ054,I'd like to understand What activities take place during NYSC orientation.,FAQ054,heldout_2,FAQ054,1.0000000000000002,True
+FAQ055,Is Do medical graduates need their professional practice licence at camp allowed or possible?,FAQ055,heldout_1,FAQ055,1.0,True
+FAQ055,Could you confirm whether Do medical graduates need their professional practice licence at camp?,FAQ055,heldout_2,FAQ055,1.0,True
+FAQ056,What is the purpose or reason I remember the fingers used during NYSC biometric registration?,FAQ056,heldout_1,FAQ056,0.9488129291534392,True
+FAQ056,Could you clarify why I remember the fingers used during NYSC biometric registration?,FAQ056,heldout_2,FAQ056,1.0000000000000002,True
+FAQ057,At what point does know the state where NYSC has deployed me?,FAQ057,heldout_1,FAQ057,0.9658269306171872,True
+FAQ057,When should someone expect know the state where NYSC has deployed me?,FAQ057,heldout_2,FAQ057,1.0000000000000002,True
+FAQ058,Could you tell me what an NYSC call-up letter?,FAQ058,heldout_1,FAQ058,1.0,True
+FAQ058,I'd like to understand an NYSC call-up letter.,FAQ058,heldout_2,FAQ058,1.0,True
+FAQ059,Is print my NYSC call-up letter online allowed or possible?,FAQ059,heldout_1,FAQ059,1.0,True
+FAQ059,Could you confirm whether print my NYSC call-up letter online?,FAQ059,heldout_2,FAQ059,1.0,True
+FAQ060,At what point does report to NYSC orientation camp?,FAQ060,heldout_1,FAQ060,0.9537258137455809,True
+FAQ060,When should someone expect report to NYSC orientation camp?,FAQ060,heldout_2,FAQ060,1.0,True
+FAQ061,Which official place can I use to find my NYSC orientation camp address?,FAQ061,heldout_1,FAQ061,0.7875828513234985,True
+FAQ061,Where should someone find my NYSC orientation camp address?,FAQ061,heldout_2,FAQ061,1.0000000000000002,True
+FAQ062,At what point does corps members receive their PPA?,FAQ062,heldout_1,FAQ062,0.9620768371232481,True
+FAQ062,When should someone expect corps members receive their PPA?,FAQ062,heldout_2,FAQ062,1.0,True
+FAQ063,Could you tell me what What sectors does NYSC prioritize for primary assignment?,FAQ063,heldout_1,FAQ063,1.0,True
+FAQ063,I'd like to understand What sectors does NYSC prioritize for primary assignment.,FAQ063,heldout_2,FAQ063,1.0,True
+FAQ064,Is consider my course or specialization when posting me to a PPA allowed or possible?,FAQ064,heldout_1,FAQ064,0.8921754565533178,True
+FAQ064,Could you confirm whether consider my course or specialization when posting me to a PPA?,FAQ064,heldout_2,FAQ064,0.8921754565533178,True
+FAQ065,Is post corps members to the private sector allowed or possible?,FAQ065,heldout_1,FAQ065,0.9346845279780923,True
+FAQ065,Could you confirm whether post corps members to the private sector?,FAQ065,heldout_2,FAQ065,0.9346845279780923,True
+FAQ066,Could you tell me what What should I do after receiving my PPA posting?,FAQ066,heldout_1,FAQ066,1.0000000000000002,True
+FAQ066,I'd like to understand What should I do after receiving my PPA posting.,FAQ066,heldout_2,FAQ066,1.0000000000000002,True
+FAQ067,Could you tell me what NYSC relocation or redeployment?,FAQ067,heldout_1,FAQ067,1.0000000000000002,True
+FAQ067,I'd like to understand NYSC relocation or redeployment.,FAQ067,heldout_2,FAQ067,1.0000000000000002,True
+FAQ068,Is apply for relocation after orientation camp allowed or possible?,FAQ068,heldout_1,FAQ068,1.0,True
+FAQ068,Could you confirm whether apply for relocation after orientation camp?,FAQ068,heldout_2,FAQ068,1.0,True
+FAQ069,Is married female corps member relocate to her husband's state allowed or possible?,FAQ069,heldout_1,FAQ069,1.0,True
+FAQ069,Could you confirm whether married female corps member relocate to her husband's state?,FAQ069,heldout_2,FAQ069,1.0,True
+FAQ070,Is relocate on health grounds allowed or possible?,FAQ070,heldout_1,FAQ070,1.0,True
+FAQ070,Could you confirm whether relocate on health grounds?,FAQ070,heldout_2,FAQ070,1.0,True
+FAQ071,Is a time limit for NYSC relocation allowed or possible?,FAQ071,heldout_1,FAQ071,1.0,True
+FAQ071,Could you confirm whether a time limit for NYSC relocation?,FAQ071,heldout_2,FAQ071,1.0,True
+FAQ072,Which official place can I use to print an approved relocation letter?,FAQ072,heldout_1,FAQ072,0.8415435933356876,True
+FAQ072,Where should someone print an approved relocation letter?,FAQ072,heldout_2,FAQ072,1.0,True
+FAQ073,Is print a PPA letter after reposting allowed or possible?,FAQ073,heldout_1,FAQ073,1.0000000000000002,True
+FAQ073,Could you confirm whether print a PPA letter after reposting?,FAQ073,heldout_2,FAQ073,1.0000000000000002,True
+FAQ074,Is encourage rural posting allowed or possible?,FAQ074,heldout_1,FAQ074,0.8303675857050707,True
+FAQ074,Could you confirm whether encourage rural posting?,FAQ074,heldout_2,FAQ074,0.8303675857050707,True
+FAQ075,Could you tell me what expected of me at my Place of Primary Assignment?,FAQ075,heldout_1,FAQ075,1.0000000000000002,True
+FAQ075,I'd like to understand expected of me at my Place of Primary Assignment.,FAQ075,heldout_2,FAQ075,1.0000000000000002,True
+FAQ076,Is simply move to another state if I dislike my deployment allowed or possible?,FAQ076,heldout_1,FAQ076,1.0,True
+FAQ076,Could you confirm whether simply move to another state if I dislike my deployment?,FAQ076,heldout_2,FAQ076,1.0,True
+FAQ077,What is the purpose or reason Community Development Service important?,FAQ077,heldout_1,FAQ077,0.9285964195894331,True
+FAQ077,Could you clarify why Community Development Service important?,FAQ077,heldout_2,FAQ077,1.0,True
+FAQ078,Could you tell me what What kinds of projects can corps members do through CDS?,FAQ078,heldout_1,FAQ078,1.0,True
+FAQ078,I'd like to understand What kinds of projects can corps members do through CDS.,FAQ078,heldout_2,FAQ078,1.0,True
+FAQ079,How would someone How should a corps member choose an individual CDS project?,FAQ079,heldout_1,FAQ079,1.0000000000000004,True
+FAQ079,What should I do if I want to How should a corps member choose an individual CDS project?,FAQ079,heldout_2,FAQ079,1.0000000000000004,True
+FAQ080,Is Are there organized NYSC CDS groups allowed or possible?,FAQ080,heldout_1,FAQ080,1.0,True
+FAQ080,Could you confirm whether Are there organized NYSC CDS groups?,FAQ080,heldout_2,FAQ080,1.0,True
+FAQ081,Is Can CDS involve health education or community outreach allowed or possible?,FAQ081,heldout_1,FAQ081,1.0,True
+FAQ081,Could you confirm whether Can CDS involve health education or community outreach?,FAQ081,heldout_2,FAQ081,1.0,True
+FAQ082,Could you tell me what SAED teach corps members?,FAQ082,heldout_1,FAQ082,0.8861684877013337,True
+FAQ082,I'd like to understand SAED teach corps members.,FAQ082,heldout_2,FAQ082,0.8861684877013337,True
+FAQ083,Is SAED only an orientation-camp activity allowed or possible?,FAQ083,heldout_1,FAQ083,1.0,True
+FAQ083,Could you confirm whether SAED only an orientation-camp activity?,FAQ083,heldout_2,FAQ083,1.0,True
+FAQ084,Is Can SAED help corps members find funding opportunities allowed or possible?,FAQ084,heldout_1,FAQ084,1.0000000000000002,True
+FAQ084,Could you confirm whether Can SAED help corps members find funding opportunities?,FAQ084,heldout_2,FAQ084,1.0000000000000002,True
+FAQ085,Is work with outside organizations on entrepreneurship training allowed or possible?,FAQ085,heldout_1,FAQ085,0.9023443190595912,True
+FAQ085,Could you confirm whether work with outside organizations on entrepreneurship training?,FAQ085,heldout_2,FAQ085,0.9023443190595912,True
+FAQ086,Is use their own skills to solve community problems allowed or possible?,FAQ086,heldout_1,FAQ086,0.8792092118113077,True
+FAQ086,Could you confirm whether use their own skills to solve community problems?,FAQ086,heldout_2,FAQ086,0.8792092118113077,True
+FAQ087,Could you tell me what What happens at the end of the NYSC service year?,FAQ087,heldout_1,FAQ087,1.0000000000000002,True
+FAQ087,I'd like to understand What happens at the end of the NYSC service year.,FAQ087,heldout_2,FAQ087,1.0000000000000002,True
+FAQ088,Could you tell me what the requirements for receiving a Certificate of National Service?,FAQ088,heldout_1,FAQ088,1.0000000000000002,True
+FAQ088,I'd like to understand the requirements for receiving a Certificate of National Service.,FAQ088,heldout_2,FAQ088,1.0000000000000002,True
+FAQ089,Could you tell me what an NYSC Certificate of Exemption?,FAQ089,heldout_1,FAQ089,1.0,True
+FAQ089,I'd like to understand an NYSC Certificate of Exemption.,FAQ089,heldout_2,FAQ089,1.0,True
+FAQ090,Which category of people qualify for NYSC exemption because of age?,FAQ090,heldout_1,FAQ090,1.0,True
+FAQ090,Who qualifies or is expected to qualify for NYSC exemption because of age?,FAQ090,heldout_2,FAQ090,0.922249136293236,True
+FAQ091,Is Are members of the Armed Forces or Police ever exempt from NYSC allowed or possible?,FAQ091,heldout_1,FAQ091,1.0,True
+FAQ091,Could you confirm whether Are members of the Armed Forces or Police ever exempt from NYSC?,FAQ091,heldout_2,FAQ091,1.0,True
+FAQ092,Is person with a national honour be exempt from NYSC allowed or possible?,FAQ092,heldout_1,FAQ092,1.0,True
+FAQ092,Could you confirm whether person with a national honour be exempt from NYSC?,FAQ092,heldout_2,FAQ092,1.0,True
+FAQ093,Which official place can I use to a home-trained graduate collect an NYSC Certificate of Exemption?,FAQ093,heldout_1,FAQ093,0.8208087573614756,True
+FAQ093,Where should someone a home-trained graduate collect an NYSC Certificate of Exemption?,FAQ093,heldout_2,FAQ093,0.9279188090101079,True
+FAQ094,Which official place can I use to a foreign-trained graduate collect an NYSC Certificate of Exemption?,FAQ094,heldout_1,FAQ094,0.7991728559383118,True
+FAQ094,Where should someone a foreign-trained graduate collect an NYSC Certificate of Exemption?,FAQ094,heldout_2,FAQ094,0.9182726107255726,True
+FAQ095,Could you tell me what an NYSC Letter of Exclusion?,FAQ095,heldout_1,FAQ095,1.0,True
+FAQ095,I'd like to understand an NYSC Letter of Exclusion.,FAQ095,heldout_2,FAQ095,1.0,True
+FAQ096,How would someone a part-time graduate obtain an NYSC Letter of Exclusion?,FAQ096,heldout_1,FAQ096,0.9192803290242539,True
+FAQ096,What should I do if I want to a part-time graduate obtain an NYSC Letter of Exclusion?,FAQ096,heldout_2,FAQ096,0.9192803290242539,True
+FAQ097,Is still issue temporary Letters of Exclusion allowed or possible?,FAQ097,heldout_1,FAQ097,0.8734443904621942,True
+FAQ097,Could you confirm whether still issue temporary Letters of Exclusion?,FAQ097,heldout_2,FAQ097,0.8734443904621942,True
+FAQ098,Is certificates be verified allowed or possible?,FAQ098,heldout_1,FAQ098,0.8394247665494722,True
+FAQ098,Could you confirm whether certificates be verified?,FAQ098,heldout_2,FAQ098,0.8394247665494722,True
+FAQ099,Could you tell me what What happens to an unclaimed Certificate of National Service after passing out?,FAQ099,heldout_1,FAQ099,1.0,True
+FAQ099,I'd like to understand What happens to an unclaimed Certificate of National Service after passing out.,FAQ099,heldout_2,FAQ099,1.0,True
+FAQ100,Could you tell me what What if my Certificate of National Service is lost?,FAQ100,heldout_1,FAQ100,1.0000000000000002,True
+FAQ100,I'd like to understand What if my Certificate of National Service is lost.,FAQ100,heldout_2,FAQ100,1.0000000000000002,True
+FAQ101,Could you tell me what What if my Certificate of Exemption or Letter of Exclusion is lost?,FAQ101,heldout_1,FAQ101,1.0,True
+FAQ101,I'd like to understand What if my Certificate of Exemption or Letter of Exclusion is lost.,FAQ101,heldout_2,FAQ101,1.0,True
+FAQ102,Could you tell me what the official NYSC website?,FAQ102,heldout_1,FAQ102,1.0,True
+FAQ102,I'd like to understand the official NYSC website.,FAQ102,heldout_2,FAQ102,1.0,True
+FAQ103,Which official place can I use to register for NYSC?,FAQ103,heldout_1,FAQ103,0.5902301024777624,True
+FAQ103,Where should someone register for NYSC?,FAQ103,heldout_2,FAQ103,1.0,True
+FAQ104,Which official place can I use to log in to my NYSC dashboard?,FAQ104,heldout_1,FAQ104,0.7799182231489227,True
+FAQ104,Where should someone log in to my NYSC dashboard?,FAQ104,heldout_2,FAQ104,1.0,True
+FAQ105,Which official place can I use to check the NYSC Senate list?,FAQ105,heldout_1,FAQ105,0.8242495978096881,True
+FAQ105,Where should someone check the NYSC Senate list?,FAQ105,heldout_2,FAQ105,1.0000000000000002,True
+FAQ106,Which official place can I use to check the NYSC mobilization timetable?,FAQ106,heldout_1,FAQ106,0.8146054165780814,True
+FAQ106,Where should someone check the NYSC mobilization timetable?,FAQ106,heldout_2,FAQ106,1.0,True
